@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>วิทยาลัยพณิชยการธนบุรี</title>
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; }
+  </style>
+</head>
+<body>
+
+  <div id="header-root"></div>
+  
+  <main>
+    <div id="hero-root"></div>
+    <div id="shortcuts-root"></div>
+    <div id="news-root"></div>
+    <div id="about-root"></div>
+    <div id="personnel-root"></div>
+    <div id="departments-root"></div>
+  </main>
+
+  <div id="contact-root"></div>
+
+  <script type="module">
+    import { initHeader } from './components/Header.js';
+    import { initHero } from './components/Hero.js';
+    import { initSystemShortcuts } from './components/SystemShortcuts.js';
+    import { initNews } from './components/News.js';
+    import { initAbout } from './components/About.js';
+    import { initPersonnel } from './components/Personnel.js';
+    import { initDepartments } from './components/Departments.js';
+    import { initContact } from './components/Contact.js';
+
+    // สั่งให้ทำงานเมื่อหน้าเว็บโหลดเสร็จ
+    window.addEventListener('DOMContentLoaded', () => {
+      initHeader('header-root');
+      initHero('hero-root');
+      initSystemShortcuts('shortcuts-root');
+      initNews('news-root');
+      initAbout('about-root');
+      initPersonnel('personnel-root');
+      initDepartments('departments-root');
+      initContact('contact-root');
+    });
+  </script>
+</body>
+</html>
